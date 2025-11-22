@@ -1,5 +1,13 @@
 # GhostTrack - Complete Project Documentation
 
+## Attribution and License
+
+**IMPORTANT: This is a fork of the original GhostTrack project by HunxByts with GUI enhancements. All original credit goes to the original author.**
+
+- Original Repository: https://github.com/HunxByts/GhostTrack
+- Original Author: HunxByts
+- This project maintains the same license as the original project
+
 ## Table of Contents
 1. [Original CLI Tool](#original-cli-tool)
 2. [New GUI Interface](#new-gui-interface)
@@ -15,13 +23,7 @@ The original GhostTrack tool is a command-line interface (CLI) application that 
 - Phone numbers (carrier, location, timezone, etc.)
 - Usernames (across multiple social platforms)
 
-### Original Usage
-```bash
-git clone https://github.com/HunxByts/GhostTrack.git
-cd GhostTrack
-pip3 install -r requirements.txt
-python3 GhostTR.py
-```
+This functionality was created by HunxByts and is attributed to the original author.
 
 ## New GUI Interface
 A modern, user-friendly GUI interface has been added to provide a more accessible experience for users who prefer graphical applications over command-line tools. The GUI maintains all the functionality of the original tool with enhanced usability.
@@ -33,6 +35,8 @@ A modern, user-friendly GUI interface has been added to provide a more accessibl
 - **Improved Output Display**: Clean, formatted results
 - **Better Error Handling**: Clear error messages
 - **Cross-platform Compatibility**: Works on Windows, macOS, and Linux
+
+GUI Enhancement by Qwen, built on the original functionality by HunxByts.
 
 ## Installation
 
@@ -85,10 +89,10 @@ start_gui.bat
 | Functionality | All features available | All features available |
 
 ## Legal Disclaimer
-This tool is for educational purposes only. Use responsibly and in accordance with local laws and regulations. The authors are not responsible for any misuse of this tool. Always obtain proper authorization before conducting any information gathering activities.
+This tool is for educational purposes only. Use responsibly and in accordance with local laws and regulations. The original authors are not responsible for any misuse of this tool. Always obtain proper authorization before conducting any information gathering activities.
 
 ## About
 - **Original Author**: HunxByts
 - **GUI Enhancement**: Qwen
 - **Version**: 2.2 (with GUI Enhancement)
-- **License**: As per original project
+- **License**: Same as original project - attributed to HunxByts

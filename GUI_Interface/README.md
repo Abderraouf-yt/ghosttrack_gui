@@ -1,5 +1,13 @@
 # GhostTrack - User Friendly GUI Interface
 
+## Attribution and License
+
+**IMPORTANT: This is a fork of the original GhostTrack project by HunxByts with GUI enhancements. All original credit goes to the original author.**
+
+- Original Repository: https://github.com/HunxByts/GhostTrack
+- Original Author: HunxByts
+- This project maintains the same license as the original project
+
 ## Overview
 This is a modern, user-friendly GUI interface for the GhostTrack tool. It maintains all the original functionality while providing an improved user experience with a graphical interface.
 
@@ -40,4 +48,6 @@ This is a modern, user-friendly GUI interface for the GhostTrack tool. It mainta
 - tkinter (comes with standard Python installation)
 
 ## Legal Disclaimer
-This tool is for educational purposes only. Use responsibly and in accordance with local laws and regulations. The authors are not responsible for any misuse of this tool.
+This tool is for educational purposes only. Use responsibly and in accordance with local laws and regulations. The original authors are not responsible for any misuse of this tool.
+
+Original tool by HunxByts. GUI enhancement by Qwen.
