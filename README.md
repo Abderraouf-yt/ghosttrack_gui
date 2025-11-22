@@ -26,6 +26,16 @@ pip3 install -r requirements.txt
 python3 GhostTR.py
 ```
 
+### New: User-Friendly GUI Interface Available!
+A modern, user-friendly GUI interface has been added for users who prefer a graphical application. The GUI maintains all the original functionality with enhanced usability.
+
+To access the GUI interface:
+```
+cd GUI_Interface
+pip install -r requirements.txt
+python ghosttrack_gui.py
+```
+
 Display on the menu ```IP Tracker```
 
 <img src="https://github.com/HunxByts/GhostTrack/blob/main/asset/ip.png " />
